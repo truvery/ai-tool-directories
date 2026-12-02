@@ -1,12 +1,12 @@
-# AI Tool Directories (189, all links verified)
+# AI Tool Directories (190 entries)
 
-A hand-verified list of **189 live AI tool directories** to submit your AI tool to. Every link was checked in July 2026 - we started from 213 candidates and removed 25 dead ones that still appear on older lists.
+The original **189 entries** are from the maintainers’ July 2026 hand-verified snapshot. The list now includes BotsTest, whose homepage and submission form Codex checked on December 2, 2026.
 
 > Full guide with tier strategy, submission kit checklist, and FAQ: [150+ AI Tool Directories to Submit Your AI Tool](https://appscribed.com/ai-tool-directories/)
 
 **How to use:** work in tiers. Start with the big general directories, hit launch platforms during launch week, then niche directories matching your category. Prepare one submission kit first: 512px logo, 60-char tagline, 150-word description, 3 screenshots.
 
-## General AI directories (160)
+## General AI directories (161)
 
 | Directory | Link |
 |---|---|
@@ -76,6 +76,7 @@ A hand-verified list of **189 live AI tool directories** to submit your AI tool 
 | Best AI Tools org | https://www.best-ai-tools.org |
 | Best of AI | https://bestofai.io |
 | Best of Web | https://www.bestofweb.site |
+| BotsTest | https://botstest.com/ |
 | Beyond AI Tools | https://www.beyondaitools.com |
 | BuildVoyage | https://buildvoyage.com |
 | Byblos AI | https://byblosai.com |
