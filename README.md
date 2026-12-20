@@ -152,6 +152,7 @@ A hand-verified list of **189 live AI tool directories** to submit your AI tool 
 | Toolkitly | https://www.toolkitly.com |
 | ToolPasta by Robopost | https://toolpasta.com |
 | Tool Pilot | https://www.toolpilot.ai |
+| TOOLPORT | https://toolportmarket.com/en/submit/ |
 | toolplateai | https://toolplateai.io |
 | Future AI Guide | https://tools.futureaiguide.com |
 | Tools | https://tools.so |
