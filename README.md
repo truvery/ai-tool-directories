@@ -150,6 +150,7 @@ A hand-verified list of **189 live AI tool directories** to submit your AI tool 
 | Toolify.ai | https://www.toolify.ai |
 | tooliq | https://tooliq.ai |
 | Toolkitly | https://www.toolkitly.com |
+| Tool Index | https://toolindex.net |
 | ToolPasta by Robopost | https://toolpasta.com |
 | Tool Pilot | https://www.toolpilot.ai |
 | toolplateai | https://toolplateai.io |
