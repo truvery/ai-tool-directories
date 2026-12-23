@@ -76,6 +76,7 @@ A hand-verified list of **189 live AI tool directories** to submit your AI tool 
 | Best AI Tools org | https://www.best-ai-tools.org |
 | Best of AI | https://bestofai.io |
 | Best of Web | https://www.bestofweb.site |
+| BestMCPServers | https://bestmcpservers.ai |
 | Beyond AI Tools | https://www.beyondaitools.com |
 | BuildVoyage | https://buildvoyage.com |
 | Byblos AI | https://byblosai.com |
